@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>My Tasks</h1>
+
+      <div class="input-row">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add a new task..."
+          autocomplete="off"
+        />
+        <button id="add-btn">Add</button>
+      </div>
+      <div class="filters">
+        <button
+          onclick="setFilter('all')"
+          id="filter-all"
+          class="active-filter"
+        >
+          All
+        </button>
+        <button onclick="setFilter('active')" id="filter-active">Active</button>
+        <button onclick="setFilter('done')" id="filter-done">Done</button>
+      </div>
+
+      <p id="counter"></p>
+      <ul id="task-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
